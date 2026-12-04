@@ -2,7 +2,7 @@
 
 React developer in Tbilisi. I build React apps like [Tempest Archive](https://tempestarchive.com/), a spoiler-aware reference site, and browser tools that process files on your device.
 
-19 months of full-stack work on a sports-venue booking platform (2025-2026). Now freelancing and open to React and frontend roles.
+13 months of full-stack work on a sports-venue booking platform (2025-2026). Now freelancing and open to React and frontend roles.
 
 **Portfolio:** [madebygio.dev](https://madebygio.dev) · **Hire me:** [Upwork](https://www.upwork.com/freelancers/madebygio) · **Résumé:** [PDF](https://madebygio.dev/giorgi-resume.pdf) · **Email:** giorgi@madebygio.dev
 
